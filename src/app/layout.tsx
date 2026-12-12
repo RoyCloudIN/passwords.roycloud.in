@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Password: RoyCloud",
+  title: "Passwords: RoyCloud",
   description: "Safely store, generate, and manage all your passwords, passkeys, and sensitive notes in one encrypted vault accessible from any device.",
 };
 
